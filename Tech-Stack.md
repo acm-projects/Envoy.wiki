@@ -18,8 +18,8 @@
                     height="40"/>
 		</td>
 		<td>
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg"
-                    alt=alt="TypeScript"
+                    <img src="https://i.imgur.com/FZQyxHY.png"
+                    alt=alt="Python"
                     width="40" 
                     height="40"/>
 		</td>
