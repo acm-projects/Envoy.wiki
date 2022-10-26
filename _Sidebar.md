@@ -32,6 +32,7 @@
     * [Routes][routes]
 * [Scripts][scripts]
 * [Misc. Issues/tips][misc]
+* [Resources & References][resources]
 
 [serverJS]: https://github.com/acm-projects/Envoy/wiki/server.js
 [folders]: https://github.com/acm-projects/Envoy/wiki/Folders
@@ -42,5 +43,6 @@
     [routes]: https://github.com/acm-projects/Envoy/wiki/Routes
 [scripts]: https://github.com/acm-projects/Envoy/wiki/Scripts-(processing)
 [misc]: https://github.com/acm-projects/Envoy/wiki/Misc.-Issues-&-Tips 
+[resources]: https://github.com/acm-projects/Envoy/wiki/Resources-References
 
 # Frontend
