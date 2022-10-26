@@ -36,8 +36,7 @@
                     alt="React" 
                     width="50" 
                     height="50"/>
-		</td>
-                <td>
+
                     <img src="https://i.imgur.com/x0xk0K8.png" 
                     alt="expressJS" 
                     width="100" 
