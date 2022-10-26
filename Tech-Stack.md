@@ -76,8 +76,6 @@
                     alt="postman"
                     width="40" 
                     height="40"/>
-		</td>
-		<td>
                     <img src="https://seeklogo.com/images/I/insomnia-logo-A35E09EB19-seeklogo.com.png"
                     alt="Insomia"
                     width="40" 
