@@ -19,7 +19,8 @@
                     <img src="https://i.imgur.com/FZQyxHY.png"
                         alt="Python"
                         width="80" 
-                        height="50"/>
+                        height="50"
+                        style="float:left"/>
 		</td>
                 <td rowspan="10">
                     <img 
