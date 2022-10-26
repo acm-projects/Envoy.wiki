@@ -3,7 +3,7 @@
 <theader>
 	<tr>
 		<td>Tech Stack Components</td>
-		<td>Technologies</td>
+		<td style="width:70%">Technologies</td>
                 <td> </td>
 	</tr>
 </theader>
