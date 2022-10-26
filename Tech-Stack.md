@@ -89,6 +89,16 @@
 ## MERN: Mongo Express React Node
 MERN stands for MongoDB, Express, React, Node. The four key technologies that make up the stack.
 * [MongoDB](https://mongodb.com/) - A document and JSON-oriented database.
+    * [What is MongoDB?](https://www.mongodb.com/what-is-mongodb)
+    * [What is a Schemaless Database?](https://www.mongodb.com/unstructured-data/schemaless)
+    * [MongoDB Examples](https://www.mongodb.com/basics/examples)
+    * [Documentation](https://www.mongodb.com/docs/)
+    * Stores data in flexible, JSON-like documents
+        * Fields can vary from document to document and data structure can be changed over time.
+        * JSON-style documents which can have varying sets of fields with different data types for each field
+        * Key-value pairs
+    * **distributed database** - high availability, horizontal scaling
+
 * [Express.js](https://expressjs.com/) - Fast minimalist web framework for Node.js.
     * [Express routing](https://expressjs.com/en/guide/routing.html)
         * **Routing** - how an application’s endpoints (URIs) respond to client requests (GET, POST, PUT, DELETE)
