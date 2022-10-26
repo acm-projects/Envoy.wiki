@@ -20,7 +20,7 @@
                         alt="Python"
                         width="80" 
                         height="50"
-                        style="float:left"/>
+                        style="float:right"/>
 		</td>
                 <td rowspan="10">
                     <img 
