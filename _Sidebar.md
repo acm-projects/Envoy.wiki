@@ -23,6 +23,8 @@
 [schemas]: https://github.com/acm-projects/Envoy/wiki/schemas
 [installation]: https://github.com/acm-projects/Envoy/wiki/Installation-Getting-Started
 
+### File Descriptions
+
 * [server.js File][serverJS]
 * [Folders][folders]
     * [Configurations][config]
