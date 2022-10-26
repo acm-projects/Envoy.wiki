@@ -94,8 +94,7 @@
 * Python - 
 
 ## Frameworks
-* [React.js][reactWebsite] - React components can be used on the client and server side.
-[reactWebsite]: https://reactjs.org/
+* [[React.js](https://reactjs.org/) - React components can be used on the client and server side.
 * Express.js - 
 
 ## Database
