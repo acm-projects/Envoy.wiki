@@ -23,11 +23,19 @@
 
 * [Folders][folders]
     * [Configurations][config]
+    * [Controllers][controllers]
+    * [Middleware][middleware]
+    * [Models][models]
+    * [Routes][routes]
 * [Scripts][scripts]
 * [Misc. Issues/tips][misc]
 
 [folders]: https://github.com/acm-projects/Envoy/wiki/Folders
     [config]: https://github.com/acm-projects/Envoy/wiki/Configurations
+    [controllers]: https://github.com/acm-projects/Envoy/wiki/Controllers
+    [middleware]: https://github.com/acm-projects/Envoy/wiki/Middleware
+    [models]: https://github.com/acm-projects/Envoy/wiki/Models
+    [routes]: https://github.com/acm-projects/Envoy/wiki/Routes
 [scripts]: https://github.com/acm-projects/Envoy/wiki/Scripts-(processing)
 [misc]: https://github.com/acm-projects/Envoy/wiki/Misc.-Issues-&-Tips 
 
