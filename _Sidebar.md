@@ -4,7 +4,7 @@
 
 *[Tech Stack][techStack]
 
-[techStack] : https://github.com/acm-projects/Envoy/wiki/Tech-Stack
+[techStack]: https://github.com/acm-projects/Envoy/wiki/Tech-Stack
 
 # Backend
 
