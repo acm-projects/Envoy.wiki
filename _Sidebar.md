@@ -22,10 +22,12 @@
 [installation]: https://github.com/acm-projects/Envoy/wiki/Installation-Getting-Started
 
 * [Folders][folders]
+    * [Configurations][config]
 * [Scripts][scripts]
 * [Misc. Issues/tips][misc]
 
 [folders]: https://github.com/acm-projects/Envoy/wiki/Folders
+    [config]: https://github.com/acm-projects/Envoy/wiki/Configurations
 [scripts]: https://github.com/acm-projects/Envoy/wiki/Scripts-(processing)
 [misc]: https://github.com/acm-projects/Envoy/wiki/Misc.-Issues-&-Tips 
 
