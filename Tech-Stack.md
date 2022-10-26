@@ -20,7 +20,7 @@
 		<td>
                     <img src="https://i.imgur.com/FZQyxHY.png"
                     alt=alt="Python"
-                    width="40" 
+                    width="80" 
                     height="40"/>
 		</td>
                 <td rowspan="10">
