@@ -89,9 +89,6 @@
 </tbody>
 </table>
 
-## Languages
-* JavaScript - 
-* Python - 
 
 ## MERN: Mongo Express React Node
 MERN stands for MongoDB, Express, React, Node. The four key technologies that make up the stack.
