@@ -9,6 +9,14 @@
 [home]: https://github.com/acm-projects/Envoy/wiki
 [techStack]: https://github.com/acm-projects/Envoy/wiki/Tech-Stack
 
+# Frontend
+
+* [Components][components]
+* [Pages][pages]
+
+[components]: https://github.com/acm-projects/Envoy/wiki/Components
+[pages]: https://github.com/acm-projects/Envoy/wiki/Pages
+
 # Backend
 
 ### Overview
@@ -52,9 +60,3 @@
 [scripts]: https://github.com/acm-projects/Envoy/wiki/Scripts-(processing)
 [misc]: https://github.com/acm-projects/Envoy/wiki/Misc.-Issues-&-Tips 
 [resources]: https://github.com/acm-projects/Envoy/wiki/Resources-References
-
-# Frontend
-
-* [Pages][pages]
-
-[pages]: https://github.com/acm-projects/Envoy/wiki/Pages
