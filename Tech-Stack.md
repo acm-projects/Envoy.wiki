@@ -19,8 +19,8 @@
 		</td>
 		<td>
                     <img src="https://i.imgur.com/FZQyxHY.png"
-                    alt=alt="Python"
-                    width="80" 
+                    alt="Python"
+                    width="100" 
                     height="40"/>
 		</td>
                 <td rowspan="10">
