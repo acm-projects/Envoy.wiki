@@ -1,7 +1,7 @@
 # Backend
 
 * [Home][home]
-* [Workflow][[techdocs](https://github.com/acm-projects/Envoy/wiki/Workflow)]
+* [Workflow][[workflow]
 * [API Descriptions][apiDescriptions]
 
 [home]: https://github.com/myproject/wiki/Home
