@@ -31,15 +31,6 @@
                 </td>
 	</tr>
 	<tr>
-		<td>Software/Infrastructure</td>
-		<td>
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" 
-                    alt="Docker" 
-                    width="40" 
-                    height="40"/>
-		</td>
-	</tr>
-	<tr>
 		<td>Frameworks</td>
 		<td>
                     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" 
