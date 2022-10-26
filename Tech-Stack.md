@@ -105,6 +105,10 @@ MERN stands for MongoDB, Express, React, Node. The four key technologies that ma
     * [Express API Reference](https://expressjs.com/en/4x/api.html)
 * [React.js](https://reactjs.org/) - React components can be used on the client and server side.
 * [Node.js](https://nodejs.org/en/) - Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine.
+    * A JavaScript runtime environment.
+    * Typically executing the JavaScript runtime in a server side fashion (not running node apps as the client).
+    * Mostly used on the server-side
+    * Designed to build scalable network applications
 
 ## AWS Services
 * S3 - 
