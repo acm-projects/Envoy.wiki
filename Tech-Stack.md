@@ -64,25 +64,7 @@
 		</td>
 	</tr>
 	<tr>
-		<td>Paradigms</td>
-		<td>
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" 
-                    alt="Docker" 
-                    width="40" 
-                    height="40"/>
-		</td>
-	</tr>
-	<tr>
-		<td>Operating System</td>
-		<td>
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" 
-                    alt="Docker" 
-                    width="40" 
-                    height="40"/>
-		</td>
-	</tr>
-	<tr>
-		<td>Documentation</td>
+		<td>AWS Services</td>
 		<td>
                     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" 
                     alt="Docker" 
