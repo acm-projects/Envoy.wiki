@@ -97,7 +97,7 @@ MERN stands for MongoDB, Express, React, Node. The four key technologies that ma
         * Fields can vary from document to document and data structure can be changed over time.
         * JSON-style documents which can have varying sets of fields with different data types for each field
         * Key-value pairs
-    * **distributed database** - high availability, horizontal scaling
+    * **Distributed Database** - high availability, horizontal scaling
 
 * [Express.js](https://expressjs.com/) - Fast minimalist web framework for Node.js.
     * [Express routing](https://expressjs.com/en/guide/routing.html)
