@@ -93,14 +93,11 @@
 * JavaScript - 
 * Python - 
 
-## Frameworks
-* [React.js](https://reactjs.org/) - React components can be used on the client and server side.
-* [Express.js](https://expressjs.com/) - Fast, unopinionated, minimalist web framework for Node.js.
-
-## Database
+## MERN: Mongo Express React Node
+MERN stands for MongoDB, Express, React, Node. The four key technologies that make up the stack.
 * [MongoDB](https://mongodb.com/) - A document and JSON-oriented database.
-
-## Runtime Environment
+* [Express.js](https://expressjs.com/) - Fast, unopinionated, minimalist web framework for Node.js.
+* [React.js](https://reactjs.org/) - React components can be used on the client and server side.
 * [Node.js](https://nodejs.org/en/) - Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine.
 
 ## AWS Services
