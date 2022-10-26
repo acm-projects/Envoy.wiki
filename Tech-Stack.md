@@ -14,14 +14,14 @@
 		<td>
                     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
                     alt="JavaScript"
-                    width="40" 
-                    height="40"/>
+                    width="50" 
+                    height="50"/>
 		</td>
 		<td>
                     <img src="https://i.imgur.com/FZQyxHY.png"
                     alt="Python"
                     width="80" 
-                    height="40"/>
+                    height="50"/>
 		</td>
                 <td rowspan="10">
                     <img 
@@ -35,14 +35,14 @@
 		<td>
                     <img src="https://i.imgur.com/q1UdjwR.png" 
                     alt="React" 
-                    width="40" 
-                    height="40"/>
+                    width="50" 
+                    height="50"/>
 		</td>
                 <td>
                     <img src="https://i.imgur.com/x0xk0K8.png" 
                     alt="expressJS" 
-                    width="40" 
-                    height="40"/>
+                    width="80" 
+                    height="50"/>
 		</td>
 	</tr>
 	<tr>
@@ -50,8 +50,8 @@
 		<td>
                     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" 
                     alt="mongodb"
-                    width="40" 
-                    height="40"/>
+                    width="50" 
+                    height="50"/>
 		</td>
 	</tr>
 	<tr>
