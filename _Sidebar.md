@@ -2,8 +2,10 @@
 
 # General Info
 
+* [Home][home]
 * [Tech Stack][techStack]
 
+[home]: https://github.com/acm-projects/Envoy/wiki
 [techStack]: https://github.com/acm-projects/Envoy/wiki/Tech-Stack
 
 # Backend
