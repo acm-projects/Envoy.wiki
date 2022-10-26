@@ -1,0 +1,5 @@
+- Scripts (processing)
+	- translatevideo.py
+	- srtUtils.py
+	- amazonUtils.py
+	- translateUtils.py
