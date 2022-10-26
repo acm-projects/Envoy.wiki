@@ -54,3 +54,7 @@
 [resources]: https://github.com/acm-projects/Envoy/wiki/Resources-References
 
 # Frontend
+
+* [Pages][pages]
+
+[pages]: https://github.com/acm-projects/Envoy/wiki/Pages
