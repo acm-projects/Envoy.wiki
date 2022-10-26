@@ -2,7 +2,7 @@
 
 # General Info
 
-*[Tech Stack][techStack]
+* [Tech Stack][techStack]
 
 [techStack]: https://github.com/acm-projects/Envoy/wiki/Tech-Stack
 
