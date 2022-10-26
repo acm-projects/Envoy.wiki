@@ -1,7 +1,7 @@
 # Backend
 
 * [Home][home]
-* [Workflow][[workflow]
+* [Workflow][workflow]
 * [API Descriptions][apiDescriptions]
 
 [home]: https://github.com/myproject/wiki/Home
