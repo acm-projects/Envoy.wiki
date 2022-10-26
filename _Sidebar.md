@@ -23,6 +23,7 @@
 [schemas]: https://github.com/acm-projects/Envoy/wiki/schemas
 [installation]: https://github.com/acm-projects/Envoy/wiki/Installation-Getting-Started
 
+* [server.js File][serverJS]
 * [Folders][folders]
     * [Configurations][config]
     * [Controllers][controllers]
@@ -32,6 +33,7 @@
 * [Scripts][scripts]
 * [Misc. Issues/tips][misc]
 
+[serverJS]: https://github.com/acm-projects/Envoy/wiki/server.js
 [folders]: https://github.com/acm-projects/Envoy/wiki/Folders
     [config]: https://github.com/acm-projects/Envoy/wiki/Configurations
     [controllers]: https://github.com/acm-projects/Envoy/wiki/Controllers
