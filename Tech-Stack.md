@@ -13,9 +13,13 @@
 		<td>Languages</td>
 		<td>
                     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-                    alt="JavaScript"
-                    width="50" 
-                    height="50"/>
+                        alt="JavaScript"
+                        width="50" 
+                        height="50"/>
+                    <img src="https://i.imgur.com/FZQyxHY.png"
+                        alt="Python"
+                        width="80" 
+                        height="50"/>
 		</td>
 		<td>
                     <img src="https://i.imgur.com/FZQyxHY.png"
