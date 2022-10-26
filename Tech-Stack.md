@@ -21,12 +21,6 @@
                         width="80" 
                         height="50"/>
 		</td>
-		<td>
-                    <img src="https://i.imgur.com/FZQyxHY.png"
-                    alt="Python"
-                    width="80" 
-                    height="50"/>
-		</td>
                 <td rowspan="10">
                     <img 
                         width="500" 
