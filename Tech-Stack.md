@@ -33,29 +33,14 @@
 	<tr>
 		<td>Frameworks</td>
 		<td>
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" 
-                    alt="Docker" 
+                    <img src="https://i.imgur.com/q1UdjwR.png" 
+                    alt="React" 
                     width="40" 
                     height="40"/>
 		</td>
-		<td>
-                    <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongoose/mongoose.png" 
-                    alt="Mongoose"
-                    width="40" 
-                    height="40"/>
-		</td>
-	</tr>
-	<tr>
-		<td>Meta Frameworks</td>
-		<td>
-                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg"
-                    alt="Express"
-                    width="40" 
-                    height="40"/>
-		</td>
-		<td>
-                    <img src="https://avatars.githubusercontent.com/u/55653464?s=64&v=4"
-                    alt="TypeGoose"
+                <td>
+                    <img src="https://i.imgur.com/x0xk0K8.png" 
+                    alt="expressJS" 
                     width="40" 
                     height="40"/>
 		</td>
