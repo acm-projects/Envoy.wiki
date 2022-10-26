@@ -1,4 +1,4 @@
-![Logo](https://imgur.com/mHYTcAz)
+![Logo](https://i.imgur.com/mHYTcAz.jpg)
 
 # General Info
 
