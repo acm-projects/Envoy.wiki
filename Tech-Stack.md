@@ -41,7 +41,7 @@
                 <td>
                     <img src="https://i.imgur.com/x0xk0K8.png" 
                     alt="expressJS" 
-                    width="80" 
+                    width="100" 
                     height="50"/>
 		</td>
 	</tr>
