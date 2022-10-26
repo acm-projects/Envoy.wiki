@@ -2,8 +2,8 @@
 
 <theader>
 	<tr>
-		<td>Tech stack components</td>
-		<td>Technologies</td>
+		<td>**Tech stack components**</td>
+		<td>**Technologies**</td>
                 <td> </td>
 	</tr>
 </theader>
