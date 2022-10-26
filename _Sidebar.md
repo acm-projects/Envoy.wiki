@@ -10,6 +10,8 @@
 
 # Backend
 
+### Overview
+
 * [Workflow][workflow]
 * [API Descriptions][apiDescriptions]
 * [Translation Process][translating]
@@ -33,6 +35,9 @@
     * [Models][models]
     * [Routes][routes]
 * [Scripts][scripts]
+
+### Other
+
 * [Misc. Issues/tips][misc]
 * [Resources & References][resources]
 
