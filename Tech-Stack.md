@@ -102,5 +102,7 @@ MERN stands for MongoDB, Express, React, Node. The four key technologies that ma
 * Polly - 
 
 ## (optional) API Platforms
-* Postman - 
-* Insomnia - 
+* [Postman](https://www.postman.com/) - An API platform for building and using APIs. (recommended)
+* [Insomnia](https://insomnia.rest/) - An API platform for building and using APIs.
+* Create, share, test and document APIs.
+
