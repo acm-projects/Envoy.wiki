@@ -89,4 +89,25 @@
 </tbody>
 </table>
 
-# Languages
+## Languages
+* JavaScript - 
+* Python - 
+
+## Frameworks
+* React.js - 
+* Express.js - 
+
+## Database
+* MongoDB - 
+
+## Runtime Environment
+* Node.js - 
+
+## AWS Services
+* S3 - 
+* Translate - 
+* Polly - 
+
+## (optional) API Platforms
+* Postman - 
+* Insomnia - 
