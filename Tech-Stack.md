@@ -112,6 +112,7 @@ MERN stands for MongoDB, Express, React, Node. The four key technologies that ma
 
 ## AWS Services
 * S3 - 
+* Transcribe - 
 * Translate - 
 * Polly - 
 
