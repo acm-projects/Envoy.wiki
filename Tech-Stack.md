@@ -18,7 +18,7 @@
                         height="50"/>
                     <img src="https://i.imgur.com/FZQyxHY.png"
                         alt="Python"
-                        width="80" 
+                        width="50" 
                         height="50"
                         style="float:right"/>
 		</td>
