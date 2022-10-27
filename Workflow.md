@@ -1,6 +1,6 @@
 ```mermaid
 graph LR
-    A[Upload Video] -- Link text --> B((Amazon S3)) -- Amazon Transcribe --> C(English.srt File) 
+    A[Upload Video] --> B((Amazon S3)) -- Amazon Transcribe --> C(English.srt File) 
     -- Amazon Translate --> D(Translated .srt file) -- Amazon Polly --> E(Envoy Algorithm) --> B
 
     
