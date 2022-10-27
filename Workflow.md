@@ -1,6 +1,6 @@
 ```mermaid
 graph LR
-    A[Square Rect] -- Link text --> B((Circle))
+    A[Upload Video] -- Link text --> B((S3))
     A --> C(Round Rect)
     B --> D{Rhombus}
     C --> D
