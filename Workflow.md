@@ -1,5 +1,7 @@
-```mermaid
+* To learn more about how we're using Amazon Web Services, click on the "Amazon S3" node.
+* To learn more about how our algorithm works, click on the "Envoy Algorithm" node.
 
+```mermaid
 
 flowchart LR
     A[Upload Video] --> B[(Amazon s3)] 
@@ -11,9 +13,7 @@ flowchart LR
 
     click B "https://github.com/acm-projects/Envoy/wiki/Tech-Stack" "Open this in a new tab" _blank
     click E "https://github.com/acm-projects/Envoy/wiki/Scripts-(processing)" "Open this in a new tab" _blank
-
-    
-    
+ 
 ```
 
 mermaid.flowchartConfig = {
