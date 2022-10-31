@@ -123,4 +123,5 @@ MERN stands for MongoDB, Express, React, Node. The four key technologies that ma
 
 ## Other
 * [Mermaid](https://mermaid-js.github.io/mermaid/#/README) - a js markdown tool used for creating diagrams and other charts.
+    * [Additional mermaid documentation](https://support.typora.io/Draw-Diagrams-With-Markdown/)
 
