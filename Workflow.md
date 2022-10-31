@@ -1,6 +1,8 @@
 * To learn more about how we're using Amazon Web Services, click on the "Amazon S3" node.
 * To learn more about how our algorithm works, click on the "Envoy Algorithm" node.
 
+<br>
+
 ```mermaid
 
 flowchart LR
