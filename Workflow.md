@@ -2,7 +2,6 @@
 * To learn more about how our algorithm works, click on the "Envoy Algorithm" node.
 
 <br>
-<br>
 
 ```mermaid
 
