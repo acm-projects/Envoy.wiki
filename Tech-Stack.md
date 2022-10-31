@@ -121,3 +121,6 @@ MERN stands for MongoDB, Express, React, Node. The four key technologies that ma
 * [Insomnia](https://insomnia.rest/) - An API platform for building and using APIs.
 * Create, share, test and document APIs.
 
+## Other
+* [Mermaid](https://mermaid-js.github.io/mermaid/#/README) - a js markdown tool used for creating diagrams and other charts.
+
