@@ -10,7 +10,7 @@ flowchart LR
     B ----> F[Translated Video]
 
     click B "https://github.com/acm-projects/Envoy/wiki/Tech-Stack" "Open this in a new tab" _blank
-    click E href "https://github.com/acm-projects/Envoy/wiki/Scripts-(processing)" "Open this in a new tab" _blank
+    click E "https://github.com/acm-projects/Envoy/wiki/Scripts-(processing)" "Open this in a new tab" _blank
 
     
     
